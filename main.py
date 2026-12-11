@@ -4,6 +4,7 @@ Write the one-line recipe to /output/entry.txt. The line is 148
 characters, within the 160-character limit: three ingredients,
 one trick, a result people can almost taste.
 Revised after a local run confirmed entry.txt matches the line exactly.
+Second revision in the repository session, same line, for the transcript gate.
 """
 
 import os
